@@ -1,0 +1,11 @@
+# Ignore sensitive config
+src/main/resources/application.properties
+src/main/resources/application.yml
+
+# Ignore build files
+/target
+
+# Ignore Eclipse files
+/.classpath
+/.project
+/.settings
